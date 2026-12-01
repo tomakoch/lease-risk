@@ -1,0 +1,17 @@
+{
+  "contract": {
+    "asset_rub": 3000000, "months": 24, "advance_share": 0.20,
+    "buyout_share": 0.12, "tariff_nominal_annual": 0.18,
+    "origination_share": 0.012, "monthly_service_share": 0.00055,
+    "annual_depreciation": 0.20, "recovery_lag_months": 3,
+    "repossession_cost_share": 0.04
+  },
+  "base": {"funding_effective_annual": 0.15, "liquidation_haircut": 0.35, "pd_odds_multiplier": 1.0},
+  "stresses": {
+    "funding_up": {"funding_effective_annual": 0.165},
+    "resale_down": {"liquidation_haircut": 0.50},
+    "risk_up": {"pd_odds_multiplier": 2.0},
+    "earlier_stop": {"event_lead_months": 6},
+    "combined": {"funding_effective_annual": 0.165, "liquidation_haircut": 0.50, "pd_odds_multiplier": 2.0}
+  }
+}

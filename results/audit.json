@@ -1,0 +1,16 @@
+{
+  "input_rows": 78146,
+  "missing_disbursement": 8622,
+  "eligible_rows": 69521,
+  "logit_calibration_offset": -0.43794488172065466,
+  "calibration_quintile_edges": [
+    0.0008285715406517707,
+    0.0018394596258571776,
+    0.0032806070023453046,
+    0.005054831245979837
+  ],
+  "test_auc_95pct_month_bootstrap": [
+    0.5599826020287141,
+    0.6360836070352459
+  ]
+}

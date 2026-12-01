@@ -1,0 +1,4 @@
+sector,loans,events,observed_rate,predicted_rate,base_approval,base_book_npv_rub
+construction,5408,55,0.01017011834,0.002575985095,1,183510777.5
+manufacturing,4197,25,0.005956635692,0.001620330295,1,142939443.9
+transport,4168,38,0.009117082534,0.002847231657,1,141286527.4
